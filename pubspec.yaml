@@ -60,9 +60,13 @@ flutter:
 
   # To add assets to your application, add an assets section, like this:
   assets:
-    - assets/start.svg
-    - assets/carrot.png
-    - assets/location.png
+    - assets/
+    # - assets/banana.png
+    # - assets/apple.png
+    # - assets/Fel_Fel.png
+    # - assets/carrot.png
+    # - assets/zangabel.png
+
 
 
   # An image asset can refer to one or more resolution-specific "variants", see

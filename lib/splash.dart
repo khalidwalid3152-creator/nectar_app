@@ -6,6 +6,7 @@ import 'package:newapp/auth/login.dart';
 import 'package:newapp/core/colors.dart';
 import 'package:newapp/core/constants/Asset.dart/images.dart';
 import 'package:newapp/core/constants/functions/push.dart';
+import 'package:newapp/feature/home.dart';
 
 class Splash extends StatefulWidget {
   const Splash({super.key});
@@ -19,7 +20,7 @@ class _SplashState extends State<Splash> {
   void initState() {
     super.initState();
     // ignore: use_build_context_synchronously
-    Future.delayed(Duration(seconds: 3), () {pushreplace(context, Login());}
+    Future.delayed(Duration(seconds: 3), () {pushreplace(context, Home());}
     );
   }
 
